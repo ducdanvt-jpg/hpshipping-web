@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harmony Pacific Shipping | Growing Together</title>
+<meta name="description" content="Harmony Pacific Shipping JSC: sea transport of petroleum products and chemicals, marine fuel supply, chartering, ship trading and agency. Based in Ho Chi Minh City.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ocean:#1E6BAE; --pacific:#0E9CEB; --sky:#5AD1FF; --sun:#FFC107; --steel:#A0A7B3; --mist:#EEF5FC;
+  --ink:#12263F; --ink2:#41566E; --line:#D5E2EF; --white:#fff;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Montserrat,Calibri,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.02em;color:#fff;font-size:15px;line-height:1.15}
+.brand img{height:46px;width:46px;object-fit:contain;border-radius:8px;background:#fff;padding:3px}
+.brand small{display:block;font-weight:600;font-size:11px;opacity:.85;letter-spacing:.12em}
+header.solid .brand{color:var(--ocean)}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-weight:600;font-size:14px;color:#fff}
+header.solid nav a{color:var(--ink)}
+nav a:hover{color:var(--sun)}
+header.solid nav a:hover{color:var(--pacific)}
+.lang{display:flex;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;overflow:hidden}
+header.solid .lang{border-color:var(--line)}
+.lang button{all:unset;cursor:pointer;padding:5px 12px;font-size:12px;font-weight:700;color:#fff}
+header.solid .lang button{color:var(--ink2)}
+.lang button[aria-pressed=true]{background:var(--sun);color:var(--ink)!important}
+.menu-btn{all:unset;display:none;cursor:pointer;color:#fff;font-weight:700;font-size:14px;padding:8px 4px}
+header.solid .menu-btn{color:var(--ink)}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,860px);display:flex;align-items:flex-end;color:#fff;background:#0b2440;overflow:hidden}
+.hero .photo{position:absolute;inset:0;background:url(img/gen-h-z7229542955607_94b2c270d53e603bd809b19dd14c210a-1.jpg) 62% 55%/cover;transform:scale(1.04);animation:drift 22s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(9,28,52,.92) 0%,rgba(9,28,52,.7) 38%,rgba(9,28,52,.05) 75%),
+  linear-gradient(0deg,rgba(9,28,52,.85) 0%,rgba(9,28,52,0) 40%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:64px;padding-top:140px}
+.hero h1{font-size:clamp(40px,6.2vw,84px);line-height:1.02;font-weight:800;letter-spacing:-.02em;max-width:780px}
+.hero p.lead{margin-top:22px;max-width:520px;font-size:clamp(16px,1.6vw,19px);color:#DCEBFA}
+.cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:14px 26px;border-radius:999px;transition:transform .15s,background .15s}
+.btn.primary{background:var(--sun);color:var(--ink)}
+.btn.primary:hover{transform:translateY(-2px);background:#ffcf33}
+.btn.ghost{border:2px solid rgba(255,255,255,.75);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+/* vessel plate */
+.plate{position:relative;z-index:2;margin-top:56px;display:grid;grid-template-columns:auto repeat(4,1fr);border-top:1px solid rgba(255,255,255,.35);max-width:860px}
+.plate div{padding:16px 22px 0 0}
+.plate b{display:block;font-size:22px;font-weight:700}
+.plate span{font-size:12px;color:#BFD9F2;font-weight:500}
+.plate .name{padding-right:34px}
+.plate .name b{color:var(--sun)}
+
+/* sections */
+section{padding:104px 0}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.12;font-weight:800;letter-spacing:-.015em;color:var(--ocean)}
+.intro{max-width:620px;margin-top:16px;color:var(--ink2)}
+
+/* services: rows not cards */
+.svc{margin-top:48px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;padding:30px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:background .2s,padding .2s}
+.row:hover{background:var(--mist);padding-left:18px;padding-right:18px}
+.row h3{font-size:22px;font-weight:700;color:var(--ink)}
+.row p{color:var(--ink2);max-width:560px}
+
+/* fleet */
+.fleet{background:var(--mist)}
+.fgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;margin-top:48px}
+.fgrid img{border-radius:6px;width:100%;aspect-ratio:16/10;object-fit:cover;box-shadow:0 18px 40px -18px rgba(18,38,63,.45)}
+.spec{width:100%;border-collapse:collapse;font-size:15px}
+.spec th{width:46%;text-align:left;font-weight:600;color:var(--ink2);padding:11px 0;border-bottom:1px solid var(--line)}
+.spec td{font-weight:700;padding:11px 0;border-bottom:1px solid var(--line)}
+.vname{font-size:30px;font-weight:800;color:var(--ink);margin-bottom:4px}
+.vsub{color:var(--ocean);font-weight:600;margin-bottom:18px}
+.note{margin-top:20px;font-size:14px;color:var(--ink2)}
+
+/* about */
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:8px}
+.agrid h3{font-size:18px;color:var(--ink);margin:26px 0 6px}
+.agrid p{color:var(--ink2)}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:2px solid var(--ink)}
+.vals div{padding:22px 20px 22px 0;border-bottom:1px solid var(--line)}
+.vals h4{font-size:17px;font-weight:700;color:var(--ocean)}
+.vals p{font-size:14px;color:var(--ink2)}
+.std{margin-top:48px;display:flex;flex-wrap:wrap;gap:10px}
+.std span{border:1.5px solid var(--ocean);color:var(--ocean);font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px}
+.partners{margin-top:26px;color:var(--ink2);font-size:15px}
+.partners b{color:var(--ink)}
+
+/* band */
+.band{position:relative;color:#fff;padding:120px 0;background:#0b2440 url(img/container-cargo-freight-ship-port-scaled.jpg) center/cover fixed}
+.band::before{content:"";position:absolute;inset:0;background:rgba(18,50,90,.82)}
+.band .wrap{position:relative}
+.band blockquote{font-size:clamp(26px,3.6vw,46px);font-weight:700;line-height:1.2;max-width:860px;letter-spacing:-.01em}
+.band cite{display:block;margin-top:20px;font-style:normal;color:var(--sky);font-weight:600}
+
+/* contact */
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;margin-top:40px}
+.cinfo dt{font-weight:700;color:var(--ocean);font-size:14px;margin-top:22px}
+.cinfo dd{font-size:17px;margin-top:2px}
+.cinfo a{text-decoration:none;border-bottom:2px solid var(--pacific)}
+form{display:grid;gap:14px}
+label{font-size:13px;font-weight:700;color:var(--ink2)}
+input,textarea{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);margin-top:5px}
+input:focus,textarea:focus{outline:none;border-color:var(--pacific);box-shadow:0 0 0 3px rgba(14,156,235,.2)}
+textarea{min-height:130px;resize:vertical}
+form button{all:unset;cursor:pointer;text-align:center;background:var(--ocean);color:#fff;font-weight:700;padding:15px;border-radius:999px;transition:background .15s}
+form button:hover{background:var(--pacific)}
+.consent{font-size:12.5px;color:var(--ink2)}
+
+footer{background:#0d2036;color:#B7C7D9;padding:48px 0 36px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#fff}
+
+@media (max-width:900px){
+  nav{position:fixed;inset:72px 0 auto 0;background:#fff;flex-direction:column;align-items:flex-start;padding:20px 24px 28px;gap:18px;display:none;box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}
+  nav.open{display:flex}
+  nav a{color:var(--ink)!important}
+  .menu-btn{display:block!important}
+  .lang{border-color:var(--line)!important}.lang button{color:var(--ink2)!important}
+  .plate{grid-template-columns:1fr 1fr}
+  .plate .name{grid-column:1/-1}
+  .row,.fgrid,.agrid,.cgrid{grid-template-columns:1fr;gap:12px}
+  .fgrid,.agrid,.cgrid{gap:36px}
+  .vals{grid-template-columns:1fr 1fr}
+  section{padding:72px 0}
+  .band{background-attachment:scroll}
+}
+@media (max-width:520px){.vals{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.hero .photo{animation:none;transform:none}html{scroll-behavior:auto}.row,.btn{transition:none}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Harmony Pacific Shipping">
+      <img src="img/logo.jpg" alt="Harmony Pacific logo">
+      <span>HARMONY PACIFIC<small>SHIPPING JSC</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" data-en="Menu" data-vi="Menu">Menu</button>
+    <nav id="nav">
+      <a href="#services" data-en="Services" data-vi="Dịch vụ">Services</a>
+      <a href="#fleet" data-en="Fleet" data-vi="Đội tàu">Fleet</a>
+      <a href="#about" data-en="About us" data-vi="Giới thiệu">About us</a>
+      <a href="#contact" data-en="Contact" data-vi="Liên hệ">Contact</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-l="en" aria-pressed="true">EN</button><button data-l="vi" aria-pressed="false">VI</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="photo" role="img" aria-label="Oil and chemical tanker Harmony Apollo under way"></div>
+  <div class="wrap">
+    <h1 data-en="Moving fuel and chemicals across Asia, safely." data-vi="Vận chuyển nhiên liệu và hóa chất khắp châu Á, an toàn.">Moving fuel and chemicals across Asia, safely.</h1>
+    <p class="lead" data-en="Harmony Pacific Shipping runs a specialised tanker fleet and supplies marine fuel, built on international standards and a simple idea: growing together." data-vi="Harmony Pacific Shipping khai thác đội tàu chuyên dụng và cung ứng nhiên liệu hàng hải, theo chuẩn quốc tế và một ý tưởng giản dị: cùng nhau phát triển.">Harmony Pacific Shipping runs a specialised tanker fleet and supplies marine fuel, built on international standards and a simple idea: growing together.</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact" data-en="Request a quote" data-vi="Yêu cầu báo giá">Request a quote</a>
+      <a class="btn ghost" href="#fleet" data-en="See our vessel" data-vi="Xem tàu của chúng tôi">See our vessel</a>
+    </div>
+    <div class="plate" aria-label="Vessel particulars">
+      <div class="name"><b>MT Harmony Apollo</b><span data-en="Oil / chemical tanker" data-vi="Tàu chở dầu / hóa chất">Oil / chemical tanker</span></div>
+      <div><b>3,449</b><span>DWT</span></div>
+      <div><b>87.34 m</b><span>LOA</span></div>
+      <div><b>11 kn</b><span data-en="Service speed" data-vi="Tốc độ">Service speed</span></div>
+      <div><b>KR</b><span data-en="Classed" data-vi="Đăng kiểm">Classed</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 data-en="What we do" data-vi="Chúng tôi làm gì">What we do</h2>
+    <p class="intro" data-en="Seven services along one supply chain, from the fuel in the tank to the ship in the port." data-vi="Bảy dịch vụ trên cùng một chuỗi cung ứng, từ nhiên liệu trong bồn đến con tàu tại cảng.">Seven services along one supply chain, from the fuel in the tank to the ship in the port.</p>
+    <div class="svc">
+      <div class="row"><h3 data-en="Marine fuel supply" data-vi="Cung ứng nhiên liệu hàng hải">Marine fuel supply</h3><p data-en="International bunkering that is professional, reliable and efficient." data-vi="Cung cấp nhiên liệu quốc tế: chuyên nghiệp, đáng tin cậy, hiệu quả.">International bunkering that is professional, reliable and efficient.</p></div>
+      <div class="row"><h3 data-en="Marine transportation" data-vi="Vận tải biển">Marine transportation</h3><p data-en="Sea transport of petroleum products and chemicals with a specialised fleet that meets international standards." data-vi="Vận chuyển sản phẩm dầu và hóa chất bằng đội tàu chuyên dụng, đạt chuẩn quốc tế.">Sea transport of petroleum products and chemicals with a specialised fleet that meets international standards.</p></div>
+      <div class="row"><h3 data-en="Ship chartering" data-vi="Thuê và cho thuê tàu">Ship chartering</h3><p data-en="Voyage or time charter with a diverse fleet, flexible for domestic and international partners." data-vi="Thuê chuyến hoặc thuê định hạn với đội tàu đa dạng, linh hoạt cho đối tác trong và ngoài nước.">Voyage or time charter with a diverse fleet, flexible for domestic and international partners.</p></div>
+      <div class="row"><h3 data-en="Ship sale and purchase" data-vi="Mua bán tàu">Ship sale and purchase</h3><p data-en="Advice, brokerage and execution of ship sale and purchase deals." data-vi="Tư vấn, môi giới và thực hiện giao dịch mua bán tàu.">Advice, brokerage and execution of ship sale and purchase deals.</p></div>
+      <div class="row"><h3 data-en="Shipping agency" data-vi="Đại lý tàu biển">Shipping agency</h3><p data-en="We represent vessels at international seaports." data-vi="Đại diện tàu tại các cảng biển quốc tế.">We represent vessels at international seaports.</p></div>
+      <div class="row"><h3 data-en="Marine logistics" data-vi="Logistics hàng hải">Marine logistics</h3><p data-en="Fast and efficient maritime logistics solutions." data-vi="Giải pháp logistics hàng hải nhanh và hiệu quả.">Fast and efficient maritime logistics solutions.</p></div>
+      <div class="row"><h3 data-en="Marine materials and stores" data-vi="Vật tư và đồ cung ứng tàu">Marine materials and stores</h3><p data-en="Flexible procedures, fast delivery, guaranteed quality." data-vi="Thủ tục linh hoạt, giao nhanh, chất lượng bảo đảm.">Flexible procedures, fast delivery, guaranteed quality.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="fleet" class="fleet">
+  <div class="wrap">
+    <h2 data-en="Our fleet" data-vi="Đội tàu">Our fleet</h2>
+    <div class="fgrid">
+      <img src="img/tau-harmony-apollo-3-1.png" alt="MT Harmony Apollo at berth" loading="lazy">
+      <div>
+        <div class="vname">MT Harmony Apollo</div>
+        <div class="vsub" data-en="Oil / chemical products tanker, Bahamas flag" data-vi="Tàu chở sản phẩm dầu / hóa chất, cờ Bahamas">Oil / chemical products tanker, Bahamas flag</div>
+        <table class="spec">
+          <tr><th>IMO</th><td>9297280</td></tr>
+          <tr><th data-en="Deadweight" data-vi="Trọng tải">Deadweight</th><td>3,449 DWT</td></tr>
+          <tr><th>GT / NT</th><td>2,361 / 1,086</td></tr>
+          <tr><th>LOA</th><td>87.34 m</td></tr>
+          <tr><th data-en="Breadth / depth" data-vi="Rộng / mớn sâu">Breadth / depth</th><td>14.00 m / 7.3 m</td></tr>
+          <tr><th data-en="Summer draft" data-vi="Mớn nước hè">Summer draft</th><td>5.831 m</td></tr>
+          <tr><th data-en="Speed" data-vi="Tốc độ">Speed</th><td>11 knots</td></tr>
+          <tr><th data-en="Built" data-vi="Năm đóng">Built</th><td>2004, Nok Bong Shipbuilding, Korea</td></tr>
+          <tr><th data-en="Class" data-vi="Đăng kiểm">Class</th><td>Korean Register (KR)</td></tr>
+        </table>
+        <p class="note" data-en="Trading across Southeast and East Asia." data-vi="Khai thác tuyến Đông Nam Á và Đông Á.">Trading across Southeast and East Asia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <blockquote data-en="Safety comes first, then compliance, then the crew. Profit comes after." data-vi="An toàn trước, rồi đến tuân thủ, rồi đến thuyền viên. Lợi nhuận đến sau.">Safety comes first, then compliance, then the crew. Profit comes after.</blockquote>
+    <cite data-en="How we make decisions at Harmony Pacific" data-vi="Cách chúng tôi ra quyết định tại Harmony Pacific">How we make decisions at Harmony Pacific</cite>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2 data-en="About us" data-vi="Giới thiệu">About us</h2>
+    <div class="agrid">
+      <div>
+        <h3 data-en="Who we are" data-vi="Chúng tôi là ai">Who we are</h3>
+        <p data-en="Harmony Pacific Shipping Joint Stock Company is a shipping company focused on international transport. We own oil and chemical tankers on regional and international routes, and offer ship management and operation, chartering, sale and purchase, agency, logistics, repair, and supply of materials and crew." data-vi="Công ty Cổ phần Vận tải Harmony Pacific là doanh nghiệp vận tải biển tập trung vào tuyến quốc tế. Chúng tôi sở hữu tàu chở dầu và hóa chất trên các tuyến khu vực và quốc tế, đồng thời cung cấp dịch vụ quản lý khai thác tàu, thuê tàu, mua bán tàu, đại lý, logistics, sửa chữa, cung ứng vật tư và thuyền viên.">Harmony Pacific Shipping Joint Stock Company is a shipping company focused on international transport. We own oil and chemical tankers on regional and international routes, and offer ship management and operation, chartering, sale and purchase, agency, logistics, repair, and supply of materials and crew.</p>
+      </div>
+      <div>
+        <h3 data-en="Where we are heading" data-vi="Chúng tôi hướng tới">Where we are heading</h3>
+        <p data-en="Sustainable growth into a full maritime service ecosystem: transport, bunkering, supplies, agency and ship brokerage, serving clients, partners, our people and the environment." data-vi="Phát triển bền vững thành hệ sinh thái dịch vụ hàng hải trọn gói: vận tải, nhiên liệu, vật tư, đại lý và môi giới tàu, phục vụ khách hàng, đối tác, con người và môi trường.">Sustainable growth into a full maritime service ecosystem: transport, bunkering, supplies, agency and ship brokerage, serving clients, partners, our people and the environment.</p>
+      </div>
+    </div>
+    <div class="vals">
+      <div><h4 data-en="Integrity" data-vi="Uy tín">Integrity</h4><p data-en="We do what we say." data-vi="Nói là làm.">We do what we say.</p></div>
+      <div><h4 data-en="Quality" data-vi="Chất lượng">Quality</h4><p data-en="Standards we can show." data-vi="Tiêu chuẩn có thể chứng minh.">Standards we can show.</p></div>
+      <div><h4 data-en="Professionalism" data-vi="Chuyên nghiệp">Professionalism</h4><p data-en="Experienced people, clear process." data-vi="Đội ngũ kinh nghiệm, quy trình rõ ràng.">Experienced people, clear process.</p></div>
+      <div><h4 data-en="Innovation" data-vi="Đổi mới">Innovation</h4><p data-en="Better ways to run ships." data-vi="Cách vận hành tàu tốt hơn.">Better ways to run ships.</p></div>
+      <div><h4 data-en="Collaboration" data-vi="Hợp tác">Collaboration</h4><p data-en="Growing together." data-vi="Cùng nhau phát triển.">Growing together.</p></div>
+      <div><h4 data-en="Responsibility" data-vi="Trách nhiệm">Responsibility</h4><p data-en="To crew, clients and the sea." data-vi="Với thuyền viên, khách hàng và biển.">To crew, clients and the sea.</p></div>
+    </div>
+    <div class="std" aria-label="Standards"><span>ISM Code</span><span>ISO 9001:2015</span><span>ISO 14001:2015</span><span>SIRE 2.0</span><span>CDI</span><span>TMSA</span></div>
+    <p class="partners" data-en="Partners and classification: Petrolimex, Island Oil Limited, Bureau Veritas, Korean Register, Singapore Bureau of Shipping, Bahamas Maritime Authority." data-vi="Đối tác và đăng kiểm: Petrolimex, Island Oil Limited, Bureau Veritas, Korean Register, Singapore Bureau of Shipping, Bahamas Maritime Authority.">Partners and classification: Petrolimex, Island Oil Limited, Bureau Veritas, Korean Register, Singapore Bureau of Shipping, Bahamas Maritime Authority.</p>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--mist)">
+  <div class="wrap">
+    <h2 data-en="Talk to us" data-vi="Liên hệ">Talk to us</h2>
+    <p class="intro" data-en="Tell us the cargo, the route and the dates. We will reply with a quote." data-vi="Cho chúng tôi biết hàng, tuyến và thời gian. Chúng tôi sẽ gửi báo giá.">Tell us the cargo, the route and the dates. We will reply with a quote.</p>
+    <div class="cgrid">
+      <dl class="cinfo">
+        <dt data-en="Office" data-vi="Văn phòng">Office</dt>
+        <dd>The Riverside, 218/10 Street No. 11, Centerhome Urban Area, Quarter 39, Thu Duc Ward, Ho Chi Minh City, Vietnam</dd>
+        <dt data-en="Phone" data-vi="Điện thoại">Phone</dt>
+        <dd><a href="tel:+84962674706">(+84) 962 674 706</a></dd>
+        <dt>Email</dt>
+        <dd><a href="mailto:sales@leomvn.com">sales@leomvn.com</a></dd>
+      </dl>
+      <form id="f">
+        <label><span data-en="Name" data-vi="Họ tên">Name</span><input name="n" required autocomplete="name"></label>
+        <label>Email<input name="e" type="email" required autocomplete="email"></label>
+        <label><span data-en="Message" data-vi="Nội dung">Message</span><textarea name="m" required></textarea></label>
+        <button type="submit" data-en="Send message" data-vi="Gửi tin nhắn">Send message</button>
+        <p class="consent" data-en="Sending opens your email app with the message ready. We use your details only to reply." data-vi="Bấm gửi sẽ mở ứng dụng email với nội dung đã điền. Chúng tôi chỉ dùng thông tin để phản hồi.">Sending opens your email app with the message ready. We use your details only to reply.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>HARMONY PACIFIC SHIPPING JOINT STOCK COMPANY</b><br>CÔNG TY CỔ PHẦN VẬN TẢI HARMONY PACIFIC</div>
+    <div>&copy; 2026 Harmony Pacific Shipping JSC.<br><span data-en="All rights reserved." data-vi="Bảo lưu mọi quyền.">All rights reserved.</span></div>
+  </div>
+</footer>
+
+<script>
+const hd=document.querySelector('header');
+const onScroll=()=>hd.classList.toggle('solid',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
+const nav=document.getElementById('nav'),mb=document.querySelector('.menu-btn');
+mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);if(o)hd.classList.add('solid')};
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+function setLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-'+l+']').forEach(el=>el.textContent=el.dataset[l]);
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  try{localStorage.setItem('hp-lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let saved='en';try{saved=localStorage.getItem('hp-lang')||(navigator.language||'').startsWith('vi')?'vi':'en'}catch(e){}
+try{const s=localStorage.getItem('hp-lang');if(s)saved=s}catch(e){}
+if(saved==='vi')setLang('vi');
+document.getElementById('f').onsubmit=e=>{
+  e.preventDefault();const d=new FormData(e.target);
+  location.href='mailto:sales@leomvn.com?subject='+encodeURIComponent('Website enquiry from '+d.get('n'))+'&body='+encodeURIComponent(d.get('m')+'\n\n'+d.get('n')+' <'+d.get('e')+'>');
+};
+</script>
+</body>
+</html>
